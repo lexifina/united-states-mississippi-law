@@ -1,0 +1,95 @@
+### Chapter 18. Office of State Public Defender
+
+#### § 99-18-1. Office of State Public Defender created; personnel; funding sources; qualifications, duties, removal of state defender; funding of agency expenses; deposit of monies into State General Fund.
+
+- There is hereby created the Office of State Public Defender. The Office of State Public Defender shall consist of a State Defender who shall be appointed by the Governor with the advice and consent of the Senate for a term of four (4) years and staffed by any necessary personnel as determined and hired by the State Defender.
+
+- Funding for the Office of State Public Defender shall come from funds available in the Capital Defense Counsel Fund, the Indigent Appeals Fund and the Public Defenders Education Fund as determined by the State Defender. The State Defender shall have the authority to transfer funds between the various funds to efficiently and effectively accomplish the mission of the Office of State Public Defender and its divisions.
+
+- The State Defender must be a duly licensed attorney admitted to the practice of law in this state, have practiced in the area of criminal law for at least five (5) years and shall meet all qualifications to serve as lead trial and appellate counsel in death penalty cases as may be set by the Supreme Court of Mississippi. The salary of the State Defender shall be no more than the maximum amount allowed by statute for a district attorney.
+
+- The State Defender may be removed by the Governor upon finding that the State Defender is not qualified under law, has failed to perform the duties of the office, or has acted beyond the scope of the authority granted by law for the office.
+
+- The Office of State Public Defender shall be responsible for the administration, budget and finances of the Divisions of Capital Defense Counsel, Indigent Appeals and Public Defender Training, which shall be divisions of the Office of State Public Defender.
+
+- The State Defender may simultaneously serve as State Defender and as director of one or more divisions but shall receive no additional compensation for doing so. Nothing in this chapter shall prohibit the State Defender from directly representing clients of the office. Nothing in this chapter shall be construed to prevent an employee of one (1) division of the Office of the State Public Defender from working, in whole or in part, for another division.
+
+- The State Defender shall coordinate the collection and dissemination of statistical data and make such reports as are required of the divisions, develop plans and proposals for further development of a statewide public defender system in coordination with the Mississippi Public Defenders Task Force and to act as spokesperson for all matters relating to indigent defense representation.
+
+- From and after July 1, 2016, the expenses of this agency shall be defrayed by appropriation from the State General Fund and all user charges and fees authorized under this section shall be deposited into the State General Fund as authorized by law.
+
+- From and after July 1, 2016, no state agency shall charge another state agency a fee, assessment, rent or other charge for services or resources received by authority of this section.
+
+HISTORY: Laws, 2000, ch. 569, § 19; Laws, 2011, ch. 343, § 1; Laws, 2012, ch. 383, § 2; Laws, 2016, ch. 459, § 64, eff from and after July 1, 2016.
+
+#### § 99-18-3. Capital Defense Counsel Division created; personnel; appointment to office; qualifications; removal.
+
+There is hereby created the Capital Defense Counsel Division within the Office of the State Public Defender. This office shall consist of a director, sometimes referred to as Capital Defender, who shall be an attorney qualified to serve as lead counsel in death penalty eligible cases and staffed by any necessary personnel as determined and hired by the State Defender. The Capital Defender shall be appointed by the State Defender. The remaining attorneys and other staff shall be appointed by the State Defender and shall serve at the will and pleasure of the State Defender. The Capital Defender and all other attorneys in the office shall be active members of The Mississippi Bar, or, if a member in good standing of the bar of another jurisdiction, must apply to and secure admission to The Mississippi Bar within twelve (12) months of the commencement of the person’s employment by the office. The Capital Defender may be removed by the State Defender upon finding that the Capital Defender is not qualified under law, has failed to perform the duties of the office, or has acted beyond the scope of the authority granted by law for the office.
+
+HISTORY: Laws, 2000, ch. 569, § 20; Laws, 2011, ch. 343, § 2, eff from and after July 1, 2011.
+
+#### § 99-18-5. Purpose of Capital Defense Counsel Division.
+
+The Capital Defense Counsel Division is created within the Office of the State Public Defender for the purpose of providing representation to indigent parties under indictment for death penalty eligible offenses and to perform such other duties as set forth by law.
+
+HISTORY: Laws, 2000, ch. 569, § 21; Laws, 2011, ch. 343, § 3, eff from and after July 1, 2011.
+
+#### § 99-18-7. Duties of division; attorneys appointed to office to be full time.
+
+The Capital Defense Counsel Division shall limit its activities to representation of defendants accused of death-eligible offenses and ancillary matters related directly to death-eligible offenses and other activities expressly authorized by statute. Representation by the division or by other court-appointed counsel under this chapter shall terminate upon completion of trial or direct appeal. The attorneys appointed to serve in the Capital Defense Counsel Division shall devote their entire time to the duties of the division, shall not represent any persons in other litigation, civil or criminal, nor in any other way engage in the practice of law, and shall in no manner, directly or indirectly, engage in lobbying activities for or against the death penalty. Any violation of this provision shall be grounds for termination from employment by the State Defender.
+
+HISTORY: Laws, 2000, ch. 569, § 22; Laws, 2011, ch. 343, § 4, eff from and after July 1, 2011.
+
+#### § 99-18-9. Compensation.
+
+The Capital Defense Director appointed under this chapter shall be compensated at no more than the maximum amount allowed by statute for a district attorney, and other attorneys in the office shall be compensated at no more than the maximum amount allowed by statute for an assistant district attorney.
+
+HISTORY: Laws, 2000, ch. 569, § 23; Laws, 2011, ch. 343, § 5, eff from and after July 1, 2011.
+
+#### § 99-18-11. Office hours of operation.
+
+The Capital Defense Counsel Division shall be open Monday through Friday for not less than eight (8) hours each day and observe such holidays and closings as prescribed by statute.
+
+HISTORY: Laws, 2000, ch. 569, § 24; Laws, 2011, ch. 343, § 6, eff from and after July 1, 2011.
+
+#### § 99-18-13. Powers and duties of State Defender.
+
+- The State Defender is hereby empowered to pay and disburse salaries, employment benefits and charges relating to employment of division staff and to establish their salaries and expenses of the office; to incur and pay travel expenses of staff necessary for the performance of the duties of the office; to rent or lease on such terms as he may think proper such office space as is necessary in the City of Jackson to accommodate the staff; to enter into and perform contracts and to purchase such necessary office supplies and equipment as may be needed for the proper administration of said offices within the funds appropriated for such purpose; and to incur and pay such other expenses as are appropriate and customary to the operation of the office.
+
+- The State Defender may provide representation to parents or guardians who have been determined by the youth court judge to be indigent and in need of representation in an abuse, neglect or termination of parental rights proceeding or appeal therefrom. Representation may be provided by staff or contract counsel including, but not limited to, by contract with legal services organizations.
+
+HISTORY: Laws, 2000, ch. 569, § 25; Laws, 2011, ch. 343, § 7; Laws, 2016, ch. 505, § 2, eff from and after July 1, 2016.
+
+#### § 99-18-15. Director to keep a docket of all indicted death eligible cases in Mississippi.
+
+The Capital Defense Director shall keep a docket of all indicted death-eligible cases originating in the courts of Mississippi which must, at all reasonable times, be open to inspection by the public and must show the county, district and court in which the cause is pending. The director shall prepare and maintain a roster of all death penalty cases in the courts of Mississippi indicating the current status of each case and submit this report to the Governor, Chief Justice of the Supreme Court and the Administrative Office of Courts monthly. The director shall also report monthly to the Administrative Office of Courts the activities, receipts and expenditures of the office.
+
+HISTORY: Laws, 2000, ch. 569, § 26; Laws, 2011, ch. 343, § 8, eff from and after July 1, 2011.
+
+#### § 99-18-17. Conflict of interest; employment of qualified private counsel; payment of fees and expenses; Capital Defense Counsel Fund.
+
+- If at any time during the representation of two (2) or more defendants, the State Defender determines that the interests of those persons are so adverse or hostile they cannot all be represented by the staff of the Capital Counsel Division without conflict of interest, or if the State Defender determines that the volume or number of representations shall so require, the State Defender, in his sole discretion, notwithstanding any statute or regulation to the contrary, shall be authorized to employ qualified private counsel. Fees and expenses approved by order of the court of original jurisdiction, including investigative and expert witness expenses of such private counsel, shall be paid by funds appropriated to the Capital Defense Counsel Fund for this purpose.
+
+- There is created in the State Treasury a special fund to be known as the Capital Defense Counsel Fund. The purpose of the fund shall be to provide funding for the Capital Defense Counsel Division. Monies from the funds derived from assessments under Section 99-19-73 shall be distributed by the State Treasurer upon warrants issued by the State Defender. The fund shall be a continuing fund, not subject to fiscal-year limitations, and shall consist of: Monies appropriated by the Legislature for the purposes of funding the Capital Defense Counsel Division; The interest accruing to the fund; Monies received under the provisions of Section 99-19-73; Monies received from the federal government; Donations; and Monies received from such other sources as may be provided by law.
+
+- Monies appropriated by the Legislature for the purposes of funding the Capital Defense Counsel Division;
+
+- The interest accruing to the fund;
+
+- Monies received under the provisions of Section 99-19-73;
+
+- Monies received from the federal government;
+
+- Donations; and
+
+- Monies received from such other sources as may be provided by law.
+
+HISTORY: Laws, 2000, ch. 569, § 27; Laws, 2005, ch. 413, § 2; Laws, 2011, ch. 343, § 9, eff from and after July 1, 2011.
+
+#### § 99-18-19. Repealed.
+
+Repealed by Laws of 2011, ch. 343,§ 13, effective from and after July 1, 2011.
+
+§ 99-18-19 . [Laws, 2000, ch. 569, § 28, eff from and after July 1, 2000.]
+
+§ 99-18-19 . [Laws, 2000, ch. 569, § 28, eff from and after July 1, 2000.]
