@@ -1,0 +1,5 @@
+### Chapter 15. Mississippi Election Code
+
+In accordance with Sections 349 and 350, Chapter 495, Laws of 1986, the provisions of Chapter 495 were submitted on November 3, 1986, to the United States Attorney General in accordance with the provisions of the Voting Rights Act of 1965, as amended and extended. On December 31, 1986, and January 2, 1987, the United States Attorney General interposed no objections to the changes involved in Chapter 495, Laws of 1986, thereby implementing the effective date of January 1, 1987, for the Election Code [§§ 23-15-1 et seq.].
+
+In accordance with Sections 349 and 350, Chapter 495, Laws of 1986, the provisions of Chapter 495 were submitted on November 3, 1986, to the United States Attorney General in accordance with the provisions of the Voting Rights Act of 1965, as amended and extended. On December 31, 1986, and January 2, 1987, the United States Attorney General interposed no objections to the changes involved in Chapter 495, Laws of 1986, thereby implementing the effective date of January 1, 1987, for the Election Code [§§ 23-15-1 et seq.].
