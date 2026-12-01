@@ -1,0 +1,17 @@
+{
+  "corpus": "us/mississippi/acts",
+  "path": "united-states/mississippi/acts",
+  "name": "Mississippi law: the constitution, the code, session laws, the administrative code and court rules",
+  "label": "Mississippi law",
+  "language": "en",
+  "code": "US-MS",
+  "coverage": "16,260 dated versions of 19,582 files from 1931-05-13 to 2026-11-30: constitution 315 files; code 5,378 files; session laws 13,022 files, 1984-2026; administrative code 809 files; court rules 58 files",
+  "history": "current-only",
+  "history_from": "1931-05-13",
+  "record_to": "2026-11-30",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Mississippi Secretary of State",
+  "future_branch": "future",
+  "record_note": "Publisher: Mississippi Secretary of State. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes."
+}
